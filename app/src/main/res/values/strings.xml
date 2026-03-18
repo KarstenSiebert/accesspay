@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">AccessPay</string>
+    <string name="package_name">com.domain.appname</string>
+    <string name="custom_url_scheme">com.domain.appname</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_activity_settings">Settings</string>
+    <string name="send">Send</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="login_details">Login</string>
+
+    <string name="transaction_mode">Transactions</string>
+    <string name="automatic_mode">Execution Mode</string>
+    <string name="automatic_mode_on">Automatic</string>
+    <string name="automatic_mode_off">Manual</string>
+    <string name="scanner_mode">Scanner Mode</string>
+    <string name="scan_mode_on">Enabled</string>
+    <string name="scan_mode_off">Disabled</string>
+</resources>
